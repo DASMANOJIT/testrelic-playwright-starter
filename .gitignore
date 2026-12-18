@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+!.env.example
+
+# Playwright and TestRelic output
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/blob-report/
+/testrelic-report/
+/testrelic-reports/
+/testrelic-results/
+/.testrelic/
+/testrelic-timeline.json
+/analytics-timeline.json
+
+# Local credentials and configuration
+.npmrc
+*.key
+*.p12
+*.pfx
+*.local
